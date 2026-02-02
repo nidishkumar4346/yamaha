@@ -1,0 +1,1311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: pretty;
+    /*border:1px solid red;*/
+}
+
+html {
+    font-size: 62.5;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    /*background-color:#eff2f7;*/
+    /* font-family:merinda,serif; */
+    font-family: nunito sans-serif;
+    color: #666666;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    font-weight: 300;
+    letter-spacing: 0.1rem;
+    /*webkit-font-smoothing:anitiliation;*/
+    /*font-optical-sizing:auto;*/
+}
+
+:root {
+    --primary-color: #e29c79;
+    --secondary-color: #666666;
+    --dark-color: #212529;
+    --light-color: #ffffff;
+    --regular-font: 1.6rem;
+    --heading-font: 2.5rem;
+    --ffprimary: "Montserrat", sans-serif;
+    --ffsecondary: "Krona One", sans-serif;
+}
+
+input,
+textarea,
+button {
+    font-family: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* parentContainer */
+header {
+    width: 100%;
+    height: auto;
+}
+
+main {
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+}
+
+
+.navBar {
+    padding: 1rem 0rem;
+}
+
+/* componentContainer */
+.navBarContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navBarBlockOne {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navBarBoxOne {
+    /* background-color: #212529; */
+    width: 80%;
+}
+
+.navBarBoxOne figure img {
+    width: auto;
+    height: 2rem;
+}
+
+.Links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Links li {
+    color: #000000;
+    font-size: 0.8rem;
+    margin-left: 1rem;
+}
+
+.Links li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+
+.hamburgerIcon {
+    display: none;
+}
+
+#iconToggle {
+    display: none;
+}
+
+
+.selectYourBike {
+    padding: 3rem 0rem;
+}
+
+
+.selectYourBikeContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.selectYourBikeBlock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.selectYourBikeBox h2 {
+    font-size: 3.1rem;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 20px;
+    font-family: var(--ffsecondary);
+}
+
+.selectYourBikeBoxTwo {
+    justify-content: center;
+    align-items: center;
+}
+
+.selectYourBikeBoxThree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #7e7d8a;
+}
+
+.selectYourBikeBoxThree span {
+    color: #0b0474;
+}
+
+.selectYourBikeBoxThree p {
+    margin-left: 3rem;
+    margin-bottom: 3rem;
+}
+
+
+.selectYourBikeBoxTwo .motor {
+    padding: 0.9rem 2.2rem;
+    border-radius: 2.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border: 1px solid #2a13ac;
+    background-color: #1e08e7;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.selectYourBikeBoxTwo button.active {
+    background-color: #0b2cff;
+    color: #ffffff;
+    border-color: #0b2cff;
+}
+
+.selectYourBikeBoxTwo .ev {
+    padding: 0.9rem 2.2rem;
+    border-radius: 2.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    /* border: 1px solid #2a13ac; */
+    background-color: transparent;
+    /* color: #f10101; */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+    color: rgba(0, 0, 0, .4);
+    border: 1px solid #ccc;
+}
+
+.selectYourBikeBoxTwo .ev:hover {
+    border: 1px solid #2a13ac;
+    background-color: transparent;
+    color: #2a13ac;
+    transition: all 0.3s ease;
+    /* border: 1px solid #ccc; */
+}
+
+
+.selectYourBikeBodyTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.selectYourBikeBlockOne {
+    /* background-color: aqua; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+.selectYourBikeBoxOne h2 {
+    /* background-color: aqua; */
+    color: #000000;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.selectYourBikeBoxOne h3 {
+    /* background-color: aqua; */
+    color: blue;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.selectYourBikeBoxOne p {
+    font-size: 1rem;
+    color: #000000;
+    margin-bottom: 2rem;
+}
+
+.selectYourBikeBoxOne button {
+    padding: 10px 22px;
+    font-size: 1.6rem;
+    font-weight: 500;
+    border-radius: 0rem;
+    border: 1px solid #220fcc;
+    background-color: #1c0de7;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.selectYourBikeBoxOne button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.selectYourBikeBlockOneOne {
+    /* background-color: aqua; */
+    display: flex;
+}
+
+.selectYourBikeBlockOneOne .selectYourbikeBoxTwo {
+    position: absolute;
+    margin-left: 1rem;
+}
+
+.selectYourbikeBoxTwo img {
+    width: 100%;
+    aspect-ratio: 8/17;
+}
+
+.selectYourBikeBox2 figure img {
+    width: 100%;
+    aspect-ratio: 1/4;
+}
+
+.selectYourbikeBoxTwo {
+    /* background-color: aqua; */
+}
+
+.selectYourBikeBlockOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.selectYourBikeBox3 h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--ffprimary);
+    color: #000;
+    font-size: 1rem;
+}
+
+.selectYourBikeBox3 figure img {
+    width: auto;
+    height: 9rem;
+}
+
+.aboutUs {
+    padding: 3rem 0rem;
+}
+
+.aboutUsContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.aboutUsBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutUsBox h2 {
+    font-family: var(--ffsecondary);
+    color: black;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.aboutUsBodyTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 4rem;
+}
+
+.aboutUsBoxOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.aboutUsCardMain {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutUsBoxThree {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.aboutUsBoxOne {
+    background-image: linear-gradient(0deg, rgba(0, 2, 215, 0.4) 0%, rgba(0, 2, 215, 0.4) 100%), url(./assets/image/about_cotb_campaign.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 7.6rem 0rem;
+}
+
+.aboutUsCardMain p {
+    font-family: var(--ffsecondary-color);
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.aboutUsCardMain button {
+    padding: 10px 22px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border-radius: 0rem;
+    border: #ffffff;
+    background-color: #ffffff;
+    color: #0b0474;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.aboutUsCardMain button:hover {
+    background-color: #0b0474;
+    color: white;
+    transition: background-color 0.2s ease;
+}
+
+.aboutUsBoxTwo {
+    background-image: linear-gradient(0deg, rgba(0, 2, 215, 0.4) 0%, rgba(0, 2, 215, 0.4) 100%), url(./assets/image/yamaha_office.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 9.5rem 0rem;
+}
+
+.aboutUsBoxTwo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 3rem;
+    text-align: start;
+}
+
+.AboutLinks {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.aboutUsBoxThree {
+    background-image: linear-gradient(0deg, rgba(0, 2, 215, 0.4) 0%, rgba(0, 2, 215, 0.4) 100%), url(./assets/image/about_bluestreak.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 5.3rem 0rem;
+}
+
+.whatsNew {
+    padding: 3rem 0rem;
+}
+
+.whatsNewContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.whatsNewBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.whatsNewBox h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000000;
+    padding: 0.9rem 0rem;
+}
+
+.mt-15V2 {
+    padding: 3rem 0rem;
+}
+
+.mt-15V2Container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.mt-15V2BodyOne {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.mt-15V2Block {
+    padding: 1.5rem 1.5rem;
+}
+
+.mt-15V2Box button {
+    padding: 0.9rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 0rem;
+    border: 1px solid #230edd;
+    background-color: #1c0de7;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mt-15V2Box button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.mt-15V2BodyTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 2rem;
+}
+
+.mt-15V2BlockTwo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 4rem;
+}
+
+.mt-15V2BoxOne {
+    margin-left: 1rem;
+}
+
+.mt-15V2BoxOne figure img {
+    width: 100%;
+    aspect-ratio: 2/1;
+}
+
+.mt-15V2BoxTwo h3 {
+    font-family: var(--ffprimary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.7rem;
+}
+
+.mt-15V2BoxTwo p {
+    font-family: var(--ffprimary);
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: #212529;
+    margin-bottom: 0.7rem;
+}
+
+.mt-15V2BoxTwo button {
+    padding: 0.8rem 1.6rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 0rem;
+    border: 1px solid #2a17d6;
+    background-color: #1c0de7;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mt-15V2BoxTwo button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.Photosvideos {
+    padding: 3rem 0rem;
+}
+
+.PhotosvideosContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.PhotosvideosBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.PhotosvideosBoxOne figure img {
+    aspect-ratio: 2.45/1;
+    width: 100%;
+}
+
+.PhotosvideosBoxOne {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.PhotosvideosBox3 button {
+    padding: 0.9rem 1.5rem;
+    font-size: 1.4rem;
+    font-weight: 200;
+    border-radius: 5rem;
+    border: 1px solid #1d0ea8;
+    background-color: #1c0de7;
+    color: #ffffff;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.PhotosvideosBox3 button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.PhotosvideosBox4 button {
+    padding: 0.9rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 400;
+    border-radius: 5rem;
+    border: 1px solid #1708f5;
+    background-color: #ffffff;
+    color: #818080;
+    cursor: pointer;
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+.PhotosvideosBox4 button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.announcement {
+    padding: 3rem 5rem;
+}
+
+.announcementContainer {
+    max-width: 1200px;
+}
+
+.announcementBox {
+    border: 1px solid rgb(12, 23, 124);
+    text-align: center;
+    padding: 1rem 0.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.announcementBlock {
+    padding: 1rem 1rem;
+}
+
+.announcementBox h2 {
+    font-family: var(--ffsecondary);
+    color: #000000;
+    font-size: 2.5rem;
+    font-weight: 200;
+    padding: 2rem 1rem;
+}
+
+.announcementBox p {
+    font-family: var(--ffprimary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 50%;
+    color: #212529;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.announcementBox button {
+    padding: 0.4rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 00;
+    border-radius: 0rem;
+    border: 1px solid #2f12d4;
+    background-color: #1c0de7;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.announcementBox button:hover {
+    background-color: var(--light-colour);
+    color: #0b0474;
+    transition: background-color 0.2s ease;
+}
+
+.contact {
+    padding: 3rem 0rem;
+}
+
+.contactContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.contactBodyOne {
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr 1fr;
+}
+
+.contactBoxTwo {
+    color: #ffffff;
+    font-family: var(--ffsecondary);
+    font-size: 1rem;
+}
+
+.bikes {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.Scootors {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.contactBoxThree {
+    color: #ffffff;
+    font-family: var(--ffsecondary);
+    font-size: 1rem;
+}
+
+.electic {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.Networks {
+    font-family: var(--ffsecondary);
+    font-size: 1.2rem;
+    font-weight: 200;
+}
+
+.guide {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.Service {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.contactBoxFour {
+    color: #ffffff;
+    font-family: var(--ffsecondary);
+    font-size: 1rem;
+}
+
+.parts {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.events {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.media {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.kit {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.Dealer {
+    font-family: var(--ffsecondary);
+    font-size: 1.1rem;
+    font-weight: 200;
+}
+
+.contactBoxFive {
+    color: #ffffff;
+    font-family: var(--ffsecondary);
+    font-size: 1rem;
+}
+
+.About {
+    font-family: var(--ffsecondary);
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+
+.contact {
+    font-family: var(--ffsecondary);
+    font-size: 1.1rem;
+    font-weight: 200;
+}
+
+.revs {
+    font-family: var(--ffsecondary);
+    font-size: 1.1rem;
+    font-weight: 200;
+}
+
+.bikes {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.Scootors {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.electic {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.Networks {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.guide {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.Service {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.parts {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.events {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.media {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.kit {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.Dealer {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.About {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.contact {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.revs {
+    font-family: var(--ffsecondary);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.contactBoxOne p {
+    font-family: var(--ffprimary);
+    font-size: 0.8rem;
+    color: #ffffff;
+    line-height: 1rem;
+    padding: 2rem 2rem;
+}
+
+.contactBoxOne figure img {
+    width: auto;
+    height: 14rem;
+    margin-top: 9rem;
+    margin-left: 9rem;
+}
+
+.contactBoxTwo li {
+    font-family: var(--ffprimary);
+    color: #b0b0b0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2rem;
+}
+
+.contactBlockTwo {
+    margin-top: 1.8rem;
+}
+
+.contactBoxThree li {
+    font-family: var(--ffprimary);
+    color: #b0b0b0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2rem;
+}
+
+.contactBlockThree {
+    margin-top: 1.8rem;
+}
+
+.contactBoxFour li {
+    font-family: var(--ffprimary);
+    color: #b0b0b0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2rem;
+}
+
+.contactBlockFour {
+    margin-top: 1.8rem;
+}
+
+.contactBoxFive li {
+    font-family: var(--ffprimary);
+    color: #b0b0b0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2rem;
+}
+
+.contactBlockFive {
+    margin-top: 1.8rem;
+}
+
+.contactBodyTwo {
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.contactBox2 {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    font-family: var(--ffprimary);
+    font-size: 0.5rem;
+    color: #ffffff;
+    width: 100%;
+    margin-left: 13rem;
+}
+
+.contactBox3 {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    font-family: var(--ffprimary);
+    font-size: 0.9rem;
+    color: #ffffff;
+    width: 100%;
+    margin-left: 7rem;
+}
+
+.contactBox4 {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    font-family: var(--ffprimary);
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin-left: 8rem;
+}
+
+.contactbox5 {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    font-family: var(--ffprimary);
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin-left: 5rem;
+}
+
+.contactBodyThree {
+    background-color: #000000;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.contactBlockOne1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-left: 30rem;
+}
+
+.contactBoxOne1 p {
+    font-family: var(--ffprimary);
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 1rem;
+}
+
+.contactBoxTwo2 li {
+    font-family: var(--ffprimary);
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 1rem;
+}
+
+/* ::::: RESPONSIVE DESIGN DEVICE SIZES ::::: */
+
+/* for Responsive Target the ROW Code (display:grid) */
+
+/* Small devices (landscape phones, upto 576px and below) */
+/* @media (width <=576px) */
+@media (max-width: 576px) {
+
+    .grid-1,
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .navBarBody,
+    {
+    grid-template-columns: 1fr;
+}
+
+.navBarBlockTwo .hamburgerIcon {
+    display: block;
+    left: 2rem;
+    cursor: pointer;
+}
+
+.Links {
+    display: none;
+    flex-direction: column;
+}
+
+.navBarBoxTwo {
+    justify-content: end;
+}
+
+.navBarBoxTwo .Links li a {
+    padding: 1rem 0rem;
+    display: flex;
+}
+
+#iconToggle:checked.links {
+    display: flex;
+}
+
+#iconToggle:checked~.Links {
+    color: #000000;
+    font-weight: 500;
+    display: flex;
+}
+
+.navBarBoxOne {
+    margin-left: 1rem;
+}
+
+/* select your bike */
+
+.selectYourBikeBox {
+    font-size: 1rem;
+}
+
+.selectYourBikeBoxThree {
+    font-size: 1.5rem;
+}
+
+.selectYourBikeBodyTwo {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.selectYourBikeBoxOne {
+    /* margin-left: 11rem; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.selectYourBikeBoxOne h2 {
+    font-size: 2rem;
+}
+
+.selectYourBikeBoxOne h3 {
+    font-size: 2rem;
+}
+
+.selectYourBikeBoxOne p {
+    font-size: 1rem;
+}
+
+.selectYourBikeBoxOne button {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.selectYourBikeBox2 {
+    margin-left: 7rem;
+}
+
+.selectYourbikeBoxTwo figure img {
+    width: 100%;
+}
+
+.aboutUsBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutUsBox h2 {
+    font-size: 2rem;
+}
+
+.aboutUsBodyTwo {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.aboutUsBlockOne {
+    padding: 1rem 6rem;
+}
+
+.aboutUsBoxOne p {
+    font-size: 1rem;
+    padding: 0rem 6rem;
+}
+
+
+.aboutUsBlockTwo {
+    padding: 1rem 6rem;
+}
+
+.aboutUsBlockThree {
+    padding: 1rem 6rem;
+}
+
+.aboutUsBoxThree p {
+    font-size: 1rem;
+    padding: 0rem 6rem;
+}
+
+.whatsNewBox h2 {
+    font-size: 2rem;
+}
+
+.mt-15V2Box button {
+    font-size: 1rem;
+}
+
+.mt-15V2BodyTwo {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.mt-15V2BlockOne {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.mt-15V2BlockTwo {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+.mt-15V2BoxTwo h2 {
+    font-size: 1rem;
+}
+
+.mt-15V2BoxTwo p {
+    font-size: 1rem;
+}
+
+.announcement {
+    max-width: 576px;
+    padding: 2rem 2rem;
+}
+
+.announcementBlock {
+    width: 100%;
+}
+
+.announcementBox h2 {
+    font-size: 2rem;
+}
+
+.announcementBox p {
+    font-size: 1rem;
+    width: 100%;
+}
+
+.contact {
+    max-width: 576px;
+}
+
+.contactBodyOne {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.contactBoxOne figure img {
+    display: none;
+}
+
+.contactBoxOne p {
+    width: 100%;
+    font-size: 1rem;
+}
+
+.contactBlockTwo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    margin-right: 9rem;
+}
+
+.contactBlockThree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    margin-right: 9rem;
+}
+
+.contactBlockFour {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    margin-right: 2rem;
+}
+
+.contactBlockFive {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    margin-right: 9rem;
+}
+
+.contactBox2{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.contactBox2 h3 {
+    font-size: 0.8rem;
+}
+
+.contactBox2 p{
+    font-size: 0.9rem;
+}
+
+.contactBodyThree{
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.contactBlockOne1{
+    background-color: aqua;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+}
+
+.contactBoxOne1 p{
+    background-color: aqua;
+}
